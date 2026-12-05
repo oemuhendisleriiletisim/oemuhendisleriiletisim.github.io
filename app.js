@@ -21,12 +21,12 @@
   const platformMeta = {
     instagram: {
       name: "Instagram",
-      heading: "Instagram Destek Yorumları",
+      heading: "Instagram — Aktif Etiket Formatı",
       mention: "@hturkyilmazomo",
     },
     twitter: {
       name: "X (Twitter)",
-      heading: "X (Twitter) Destek Yorumları",
+      heading: "X (Twitter) — Aktif Etiket Formatı",
       mention: "@HTurkyilmazOMO",
     },
   };
@@ -522,12 +522,14 @@
     }
   });
 
-  campaignBadgeBtn.addEventListener("click", async () => {
-    const copied = await copyToClipboard(siteConfig.campaignTag);
-    if (copied) {
-      showToast(`${siteConfig.campaignTag} etiketi kopyalandı ✓`);
-    }
-  });
+  if (campaignBadgeBtn) {
+    campaignBadgeBtn.addEventListener("click", async () => {
+      const copied = await copyToClipboard(siteConfig.campaignTag);
+      if (copied) {
+        showToast(`${siteConfig.campaignTag} etiketi kopyalandı ✓`);
+      }
+    });
+  }
 
   if (hashtagChipsEl) {
     hashtagChipsEl.addEventListener("click", async (event) => {

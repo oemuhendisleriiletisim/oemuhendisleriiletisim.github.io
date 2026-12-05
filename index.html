@@ -185,27 +185,51 @@
     </header>
 
     <main class="container main-content">
-      <!-- Aktif Platform Bilgi Şeridi -->
-      <section class="platform-banner" aria-label="Aktif Platform Bilgisi">
-        <div class="platform-banner-text">
-          <h2 id="activePlatformHeading" class="platform-banner-title">Instagram Destek Yorumları</h2>
-          <p id="activePlatformSub" class="platform-banner-sub">
-            Aktif etiket formatı: <strong>@hturkyilmazomo</strong> · <strong>#OEMeKADRO</strong> · <strong>#OEMe250KADRO</strong> · <strong>#OrmanEndüstri</strong>
-          </p>
-        </div>
-        <button type="button" id="campaignBadge" class="campaign-badge" title="Etiketi kopyala">
-          <span class="badge-dot" aria-hidden="true"></span>
-          <span>#OEMeKADRO</span>
-        </button>
-      </section>
+      <!-- Kompakt Açılır-Kapanır Bilgi ve Etiket Bölümleri (İlk Açılışta Kapalı) -->
+      <section class="compact-accordions" aria-label="Etiket ve Kullanım Bilgileri">
+        <!-- 1. Aktif Etiket Formatı (Başlangıçta Kapalı) -->
+        <details class="accordion-card">
+          <summary class="accordion-summary">
+            <span class="accordion-title-group">
+              <span class="accordion-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20.59 13.41 13.42 20.58a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z" />
+                  <line x1="7" y1="7" x2="7.01" y2="7" />
+                </svg>
+              </span>
+              <span class="accordion-label-stack">
+                <span id="activePlatformHeading" class="accordion-title">Instagram — Aktif Etiket Formatı</span>
+              </span>
+            </span>
+            <svg class="chevron-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m6 9 6 6 6-6" />
+            </svg>
+          </summary>
+          <div class="accordion-body">
+            <p id="activePlatformSub" class="platform-banner-sub">
+              Aktif etiket formatı: <strong>@hturkyilmazomo</strong> · <strong>#OEMeKADRO</strong> · <strong>#OEMe250KADRO</strong> · <strong>#OrmanEndüstri</strong>
+            </p>
+          </div>
+        </details>
 
-      <!-- Tek Tıkla Kopyalanabilir Hashtag Örnekleri -->
-      <section class="hashtags-section" aria-label="Tek Tıkla Kopyalanabilir Hashtag Örnekleri">
-        <div class="hashtags-box">
-          <div class="hashtags-header">
-            <div class="hashtags-title-wrap">
+        <!-- 2. Tek Tıkla Kopyalanabilir Hashtag Örnekleri (Başlangıçta Kapalı) -->
+        <details class="accordion-card">
+          <summary class="accordion-summary">
+            <span class="accordion-title-group">
               <span class="hashtags-icon" aria-hidden="true">#</span>
-              <h3 class="hashtags-title">Tek Tıkla Kopyalanabilir Hashtag Örnekleri</h3>
+              <span class="accordion-title">Tek Tıkla Kopyalanabilir Hashtag Örnekleri</span>
+            </span>
+            <svg class="chevron-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m6 9 6 6 6-6" />
+            </svg>
+          </summary>
+          <div class="accordion-body accordion-body-hashtags">
+            <div id="hashtagChips" class="hashtag-chips" role="group" aria-label="Kopyalanabilir hashtagler">
+              <button type="button" class="hashtag-chip" data-hashtag="#OEMeKADRO">#OEMeKADRO</button>
+              <button type="button" class="hashtag-chip" data-hashtag="#OEMe250KADRO">#OEMe250KADRO</button>
+              <button type="button" class="hashtag-chip" data-hashtag="#OrmanEndüstri">#OrmanEndüstri</button>
+              <button type="button" class="hashtag-chip" data-hashtag="#ormanendustri">#ormanendustri</button>
+              <button type="button" class="hashtag-chip" data-hashtag="#OrmanEndüstriMühendisi">#OrmanEndüstriMühendisi</button>
             </div>
             <button type="button" id="copyAllHashtagsBtn" class="btn-copy-all-tags">
               <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -215,34 +239,27 @@
               <span>Tümünü Kopyala</span>
             </button>
           </div>
-          <div id="hashtagChips" class="hashtag-chips" role="group" aria-label="Kopyalanabilir hashtagler">
-            <button type="button" class="hashtag-chip" data-hashtag="#OEMeKADRO">#OEMeKADRO</button>
-            <button type="button" class="hashtag-chip" data-hashtag="#OEMe250KADRO">#OEMe250KADRO</button>
-            <button type="button" class="hashtag-chip" data-hashtag="#OrmanEndüstri">#OrmanEndüstri</button>
-            <button type="button" class="hashtag-chip" data-hashtag="#ormanendustri">#ormanendustri</button>
-            <button type="button" class="hashtag-chip" data-hashtag="#OrmanEndüstriMühendisi">#OrmanEndüstriMühendisi</button>
-          </div>
-        </div>
-      </section>
+        </details>
 
-      <!-- Kısa Kullanım Notu (Açılır / Kapanır) -->
-      <section class="notice-section" aria-label="Kullanım Notu">
-        <details class="info-notice" open>
-          <summary class="info-notice-summary">
-            <span class="info-notice-title">
-              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <circle cx="12" cy="12" r="10" />
-                <path d="M12 16v-4" />
-                <path d="M12 8h.01" />
-              </svg>
-              <span>Kısa Kullanım Notu</span>
+        <!-- 3. Kısa Kullanım Notu (Başlangıçta Kapalı) -->
+        <details class="accordion-card accordion-card-notice">
+          <summary class="accordion-summary">
+            <span class="accordion-title-group">
+              <span class="accordion-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10" />
+                  <path d="M12 16v-4" />
+                  <path d="M12 8h.01" />
+                </svg>
+              </span>
+              <span class="accordion-title">Kısa Kullanım Notu</span>
             </span>
             <svg class="chevron-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="m6 9 6 6 6-6" />
             </svg>
           </summary>
-          <div class="info-notice-body">
-            <p>
+          <div class="accordion-body">
+            <p class="notice-text">
               Spama düşmemek için lütfen <strong>farklı numaralı yorumları</strong> seçin ve yorumlar arasına <strong>birkaç dakika ara verin</strong>.
             </p>
           </div>
