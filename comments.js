@@ -560,4 +560,132 @@ window.commentsData = [
     category: "kadro",
     text: "DKMP’de atılan ilk adımın ardından hedefimiz net: OGM personel alımında 250 Orman Endüstri Mühendisi kadrosu ve ilgili tüm kamu kurumlarında düzenli istihdam! Ülkemize hizmet etmeye hazırız. 🌲✨ @HTurkyilmazOMO #OEMeKADRO #OEMe250KADRO #OrmanEndüstri",
   },
+
+  // =========================================================
+  // INSTAGRAM — YENİ EK YORUMLAR (#81–#90)
+  // =========================================================
+  {
+    id: 81,
+    platform: "instagram",
+    category: "kadro",
+    text: "Orman Genel Müdürlüğü bünyesinde 2023 başından bu yana doğrudan alımı yapılmayan Orman Endüstri Mühendisleri olarak; 30 Orman Bölge Müdürlüğümüzün sahadaki teknik ihtiyacını karşılamak üzere 250 OGM kadrosu talep ediyoruz. 2016–2026 atama istatistiklerimiz, mevzuat dayanaklarımız ve tüm teknik gerekçelerimizle mesleğimizin asli yuvasında görev almaya hazırız. 🌲📊 #OEMeKADRO #OrmanEndüstriMühendisleri @hturkyilmazomo @bekirkaracabey_",
+  },
+  {
+    id: 82,
+    platform: "instagram",
+    category: "genel",
+    text: "5531 sayılı Kanun kapsamında; ormandan üretilen emvalin ölçümü, tasnifi, standardizasyonu ve katma değerli ürüne dönüştürülmesi süreçlerinin asli teknik sorumlusu Orman Endüstri Mühendisleridir. Sahada uzmanlık gerektiren bu kritik aşamaların eksiksiz yürütülmesi için yaklaşan alımda OGM bünyesinde 250 Orman Endüstri Mühendisi kadrosu açılmasını bekliyoruz. 🌲⚖️ #OEMeKADRO #OrmanEndüstriMühendisliği @hturkyilmazomo @bekirkaracabey_",
+  },
+  {
+    id: 83,
+    platform: "instagram",
+    category: "kurum",
+    text: "30 Aralık 2026’da yürürlüğe girecek AB Ormansızlaşma Tüzüğü (EUDR) kapsamında Türkiye’nin orman ürünleri ve mobilya ihracatında rekabet gücünü koruyabilmesi için hammaddeden nihai ürüne uzanan izlenebilirlik zinciri şarttır. Bu süreci sahada bilimsel ve teknik olarak yönetecek tek disiplin Orman Endüstri Mühendisliğidir. Ülkemiz ihracatı ve ormancılığımız adına OGM’ye 250 kadro talep ediyoruz. 🌍🌲 #OEMeKADRO #EUDR @hturkyilmazomo @bekirkaracabey_",
+  },
+  {
+    id: 84,
+    platform: "instagram",
+    category: "kurum",
+    text: "Orman emvali taşıma belgeleri, barkodlu depo kayıtları ve firmaların 6 aylık Ek-7 üretim-sevkiyat beyanlarının teknik randıman ve fire hesabıyla denetlenmesi doğrudan Orman Endüstri Mühendislerinin uzmanlık alanıdır. Kayıt dışılığın önlenmesi ve milli servetimizin korunması için OGM teşkilatında 250 Orman Endüstri Mühendisi istihdamı artık bir zorunluluktur. 🌲📋 #OEMeKADRO @hturkyilmazomo @bekirkaracabey_",
+  },
+  {
+    id: 85,
+    platform: "instagram",
+    category: "kadro",
+    text: "Her yıl 300’ün üzerinde mezun veren bölümümüz, 2016–2026 döneminde kamuda en düşük kadro ayrılan mühendislik dallarından biri haline gelmiştir. KPSS 4869 nitelik koduyla yıllardır atama bekleyen binlerce genç mühendis olarak; emeğimizin ve eğitimimizin karşılığı olan 250 OGM kadrosu müjdesini bekliyoruz. 🌲📉 #OEMeKADRO @hturkyilmazomo @bekirkaracabey_",
+  },
+  {
+    id: 86,
+    platform: "instagram",
+    category: "kurum",
+    text: "Türkiye genelindeki 30 Orman Bölge Müdürlüğümüzde; endüstriyel odun üretimi, depo standardizasyonu, kalite kontrol ve planlama süreçlerinde ciddi bir teknik personel açığı bulunmaktadır. Teşkilatımızın üretim verimliliğini ve kalite standartlarını en üst seviyeye çıkarmak için OGM bünyesinde 250 Orman Endüstri Mühendisi kadrosu talep ediyoruz. 🌲🏗️ #OEMeKADRO @hturkyilmazomo @bekirkaracabey_",
+  },
+  {
+    id: 87,
+    platform: "instagram",
+    category: "genel",
+    text: "Ormanlarımızdan elde edilen her metreküp emvalin değer kaybına uğramadan, yüksek katma değerli sanayi ürünlerine dönüşmesi milli ekonomimiz için hayati önem taşımaktadır. Hammaddeyi tanıyan, işleyen ve standartlaştıran Orman Endüstri Mühendislerinin OGM bünyesinde 250 kadro ile görev alması hem teşkilatımıza hem ülke ekonomisine doğrudan kazanç sağlayacaktır. 🌲🇹🇷 #OEMeKADRO @hturkyilmazomo @bekirkaracabey_",
+  },
+  {
+    id: 88,
+    platform: "instagram",
+    category: "genel",
+    text: "Sürdürülebilir ormancılık ve doğal kaynak yönetimi; sahada doğru planlama, izlenebilir üretim ve güçlü bir mühendislik kadrosuyla mümkündür. Bu doğrultuda Orman Genel Müdürlüğü bünyesinde 250 Orman Endüstri Mühendisi kadrosuyla yeşil vatanımıza hizmet etmek istiyoruz. 🌲🌿 #OEMeKADRO @hturkyilmazomo @bekirkaracabey_",
+  },
+  {
+    id: 89,
+    platform: "instagram",
+    category: "kadro",
+    text: "Üniversitelerimizden donanımlı şekilde mezun olan binlerce Orman Endüstri Mühendisi, bilgi birikimini ve enerjisini kamuda devletimizin hizmetine sunmak için gün sayıyor. Yıllardır süren bekleyişin sona ermesi ve mesleğimizin sahadaki yerini alması adına yaklaşan personel alımında OGM’ye 250 kadro ayrılmasını talep ediyoruz. 🌲🎓 #OEMeKADRO @hturkyilmazomo @bekirkaracabey_",
+  },
+  {
+    id: 90,
+    platform: "instagram",
+    category: "kadro",
+    text: "5531 sayılı Kanun yetkimiz, EUDR izlenebilirlik süreçleri ve 30 Orman Bölge Müdürlüğümüzün saha ihtiyacı doğrultusunda; yaklaşan alımda OGM bünyesinde 250 Orman Endüstri Mühendisi kadrosuna yer verilmesini arz ve talep ediyoruz. 🌲🤝 #OEMeKADRO #OrmanEndüstriMühendisleri @hturkyilmazomo @bekirkaracabey_",
+  },
+
+  // =========================================================
+  // X (TWITTER) — YENİ EK TWEETLER (#91–#100)
+  // =========================================================
+  {
+    id: 91,
+    platform: "twitter",
+    category: "kadro",
+    text: "2023 başından bu yana doğrudan alımı yapılmayan Orman Endüstri Mühendisleri olarak; 30 Orman Bölge Müdürlüğümüzün sahadaki teknik ihtiyacını karşılamak üzere 250 OGM kadrosu talep ediyoruz. 🌲📊 #OEMeKADRO @hturkyilmazomo",
+  },
+  {
+    id: 92,
+    platform: "twitter",
+    category: "genel",
+    text: "5531 sayılı Kanun kapsamında emvalin ölçümü, tasnifi ve standardizasyonu Orman Endüstri Mühendislerinin asli yetkisidir. Sahadaki bu kritik süreçler için OGM’ye 250 kadro açılmasını bekliyoruz. 🌲⚖️ #OEMeKADRO @hturkyilmazomo",
+  },
+  {
+    id: 93,
+    platform: "twitter",
+    category: "kurum",
+    text: "AB Ormansızlaşma Tüzüğü (EUDR) kapsamında orman ürünleri ve mobilya ihracatımızda izlenebilirlik zinciri şarttır. Bu süreci bilimsel ve teknik yönetecek tek disiplin OEM’dir. OGM’ye 250 kadro talep ediyoruz. 🌍🌲 #OEMeKADRO @hturkyilmazomo",
+  },
+  {
+    id: 94,
+    platform: "twitter",
+    category: "kurum",
+    text: "Barkodlu depo kayıtları ve firmaların 6 aylık Ek-7 üretim-sevkiyat beyanlarının randıman ve fire hesabıyla denetlenmesi doğrudan uzmanlık alanımızdır. Kayıt dışılığı önlemek için OGM’ye 250 OEM kadrosu şarttır. 🌲📋 #OEMeKADRO @hturkyilmazomo",
+  },
+  {
+    id: 95,
+    platform: "twitter",
+    category: "kadro",
+    text: "Her yıl 300’ün üzerinde mezun veren bölümümüz, 2016–2026 döneminde kamuda en az kadro ayrılan mühendisliklerden biri oldu. KPSS 4869 nitelik koduyla yıllardır atama bekleyen binlerce mühendis olarak OGM’ye 250 kadro bekliyoruz. 🌲📉 #OEMeKADRO @hturkyilmazomo",
+  },
+  {
+    id: 96,
+    platform: "twitter",
+    category: "kurum",
+    text: "30 Orman Bölge Müdürlüğümüzde; endüstriyel odun üretimi, depo standardizasyonu, kalite kontrol ve planlama süreçlerinde ciddi teknik personel açığı var. Verimliliği artırmak için OGM’ye 250 OEM kadrosu talep ediyoruz. 🌲🏗️ #OEMeKADRO @hturkyilmazomo",
+  },
+  {
+    id: 97,
+    platform: "twitter",
+    category: "genel",
+    text: "Ormanlarımızdan elde edilen her metreküp emvalin değer kaybına uğramadan katma değerli ürüne dönüşmesi milli ekonomimiz için hayatidir. Hammaddeyi tanıyan ve işleyen Orman Endüstri Mühendisleri için OGM’ye 250 kadro istiyoruz. 🌲🇹🇷 #OEMeKADRO @hturkyilmazomo",
+  },
+  {
+    id: 98,
+    platform: "twitter",
+    category: "genel",
+    text: "Sürdürülebilir ormancılık; sahada doğru planlama, izlenebilir üretim ve güçlü mühendislik kadrosuyla mümkündür. OGM bünyesinde 250 Orman Endüstri Mühendisi kadrosuyla yeşil vatanımıza hizmet etmeye hazırız. 🌲🌿 #OEMeKADRO @hturkyilmazomo",
+  },
+  {
+    id: 99,
+    platform: "twitter",
+    category: "kadro",
+    text: "Üniversitelerimizden donanımlı mezun olan binlerce Orman Endüstri Mühendisi, bilgi birikimini devletimizin hizmetine sunmak için gün sayıyor. Yıllardır süren bekleyişin bitmesi adına yaklaşan alımda OGM’ye 250 kadro talep ediyoruz. 🌲🎓 #OEMeKADRO @hturkyilmazomo",
+  },
+  {
+    id: 100,
+    platform: "twitter",
+    category: "kadro",
+    text: "5531 sayılı Kanun yetkimiz, EUDR izlenebilirlik süreçleri ve 30 Orman Bölge Müdürlüğümüzün saha ihtiyacı doğrultusunda; yaklaşan alımda OGM bünyesinde 250 Orman Endüstri Mühendisi kadrosuna yer verilmesini arz ve talep ediyoruz. 🌲🤝 #OEMeKADRO @hturkyilmazomo",
+  },
 ];
