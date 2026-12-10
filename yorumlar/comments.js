@@ -18,8 +18,8 @@ window.siteConfig = {
   instagramHandle: "@oemuhendisleri",
   instagramUrl: "https://www.instagram.com/oemuhendisleri/",
   // X (Twitter) hesap bilginizi buradan güncelleyebilirsiniz:
-  twitterHandle: "@oemuhendisleri",
-  twitterUrl: "https://x.com/oemuhendisleri",
+  twitterHandle: "@OEMuhendisleri",
+  twitterUrl: "https://x.com/OEMuhendisleri",
   // İletişim e-posta adresinizi buradan güncelleyebilirsiniz:
   contactEmail: "oemuhendisleri@gmail.com",
   hashtagExamples: [
